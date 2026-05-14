@@ -71,11 +71,9 @@ def continue_calculation():
 
 def print_banner():
     banner = """
-    ╔════════════════════════════════════╗
-    ║         КОНСОЛЬНЫЙ КАЛЬКУЛЯТОР     ║
-    ║        Поддерживает: + - * /       ║
-    ║        С сохранением истории       ║
-    ╚════════════════════════════════════╝
+    [КОНСОЛЬНЫЙ КАЛЬКУЛЯТОР]     
+    [Поддерживает: + - * /]       
+    [С сохранением истории]       
     """
     print(banner)
 
@@ -90,18 +88,16 @@ def main():
         result, error = calculate(num1, num2, operation)
         
         if error:
-            print(f"\n❌ {error}")
+            print(f"\n{error}")
         else:
-            print(f"\n✅ Результат: {result}")
+            print(f"\nРезультат: {result}")
             add_to_history(num1, num2, operation, result)
         
         if not continue_calculation():
             break
     
     show_history()
-    
-    print(f"\nРепозиторий проекта: {gitHub}")
-    print("Спасибо за использование калькулятора!")
+    print("Прощай!")
 
 
 if __name__ == "__main__":
