@@ -1,4 +1,4 @@
-gitHub = "https://github.com/XYZeckta/ten"
+gitHub = "https://github.com/XYZeckta/ten.git"
 history = []
 
 def add_to_history(num1, num2, operation, result):
